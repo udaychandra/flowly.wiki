@@ -1,4 +1,4 @@
-Welcome to the flowly!
+Welcome to flowly!
 
 Running vert.x verticles as fat jars:
 * Create a shadow jar (fat jar). For example to run auth server:
